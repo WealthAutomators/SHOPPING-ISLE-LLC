@@ -49,14 +49,6 @@ const organizationSchema = {
   url: siteUrl,
   email: company.email,
   slogan: company.tagline,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: company.address.street,
-    addressLocality: company.address.city,
-    addressRegion: company.address.state,
-    postalCode: company.address.zip,
-    addressCountry: company.address.country,
-  },
   sameAs: [
     company.social.facebook,
     company.social.twitter,

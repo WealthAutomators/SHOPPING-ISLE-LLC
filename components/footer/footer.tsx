@@ -92,11 +92,6 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
-              <li className="pt-3 leading-relaxed">
-                {company.address.street}
-                <br />
-                {company.address.city}, {company.address.state} {company.address.zip}
-              </li>
               <li>
                 <a
                   href={`mailto:${company.email}`}

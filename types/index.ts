@@ -58,6 +58,7 @@ export interface Testimonial {
   rating: number;
   text: string;
   location: string;
+  image: string;
 }
 
 export interface NavLink {

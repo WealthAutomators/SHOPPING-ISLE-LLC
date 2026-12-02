@@ -32,7 +32,7 @@ export default function AboutPage() {
               lasting quality into modern life.
             </p>
             <p className="mt-4">
-              Based in Plantation, Florida, we partner with trusted makers to offer premium pieces
+              We partner with trusted makers to offer premium pieces
               without compromise. Every item in our catalog is chosen with intention, and our team
               is dedicated to making your shopping experience feel as measured and beautiful as the
               spaces you create.
