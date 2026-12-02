@@ -55,7 +55,7 @@ export const testimonials: Testimonial[] = [
     rating: 5,
     text: "We reach for the Teak Desk Organizer Tray during long work days almost daily. Sturdy, easy to use, and natural oil finish turned out to be genuinely useful.",
     image: "/products/teak-desk-organizer-1.jpg",
-    location: "Plantation, FL",
+    location: "Austin, TX",
   },
   {
     id: "8",
